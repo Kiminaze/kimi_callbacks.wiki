@@ -7,11 +7,11 @@ Triggers a callback on server side with the default timeout (5000ms).
 local [...] = Trigger(callbackName: string[, ...:any])
 ```
 
-### Parameter:
+**Parameter:**
 - **callbackName**: The name of the callback to trigger.
 - **...**: The values to be send to the server callback.
 
-### Return values:
+**Return values:**
 - Can be any values returned from the server.
 
 
@@ -22,12 +22,12 @@ Triggers a callback on server side with a specified timeout.
 local [...] = TriggerWithTimeout(callbackName: string, timeout: integer[, ...:any])
 ```
 
-### Parameter
+**Parameter:**
 - **callbackName**: The name of the callback to trigger.
 - **timeout**: The timeout to use during the callback (in milliseconds).
 - **...**: The values to be send to the server callback.
 
-### Return values:
+**Return values:**
 - Can be any values returned from the server.
 
 
@@ -38,13 +38,13 @@ Triggers a callback on server side and executes a specified handler function ins
 TriggerAsync(callbackName: string, handler: function[, ...:any])
 ```
 
-### Parameter
+**Parameter:**
 - **callbackName**: The name of the callback to trigger.
 - **handler**: The handler function to execute after a callback with the following signature:
   ```lua
   function([...])
   ```
-  ### Parameter:
+  **Parameter:**
   - **...**: Any values returned by the server.
 - **...**: The values to be send to the server callback.
 
@@ -56,13 +56,13 @@ Triggers a callback on server side and executes a specified handler function ins
 TriggerWithTimeoutAsync(callbackName: string, timeout: integer, handler: function[, ...:any])
 ```
 
-### Parameter
+**Parameter:**
 - **callbackName**: The name of the callback to trigger.
 - **timeout**: The timeout to use during the callback (in milliseconds).
 - **handler**: The handler function to execute after a callback with the following signature:
   ```lua
   function([...: any])
   ```
-  ### Parameter:
+  **Parameter:**
   - **...**: Any values returned by the server.
 - **...**: The values to be send to the server callback.
