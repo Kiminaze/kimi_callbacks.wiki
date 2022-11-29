@@ -7,12 +7,12 @@ Triggers a callback on client side with the default timeout (5000ms).
 local [...] = Trigger(callbackName: string, playerId: string[, ...:any])
 ```
 
-### Parameter:
+**Parameter:**
 - **callbackName**: The name of the callback to trigger.
 - **playerId**: The player id (source) of the player to use for the callback.
 - **...**: The values to be send to the client callback.
 
-### Return values:
+**Return values:**
 - Can be any values returned from the client.
 
 
@@ -23,13 +23,13 @@ Triggers a callback on client side with a specified timeout.
 local [...] = TriggerWithTimeout(callbackName: string, playerId: string, timeout: integer[, ...:any])
 ```
 
-### Parameter
+**Parameter:**
 - **callbackName**: The name of the callback to trigger.
 - **playerId**: The player id (source) of the player to use for the callback.
 - **timeout**: The timeout to use during the callback (in milliseconds).
 - **...**: The values to be send to the client callback.
 
-### Return values:
+**Return values:**
 - Can be any values returned from the client.
 
 
@@ -40,14 +40,14 @@ Triggers a callback on client side and executes a specified handler function ins
 TriggerAsync(callbackName: string, playerId: string, handler: function[, ...:any])
 ```
 
-### Parameter
+**Parameter:**
 - **callbackName**: The name of the callback to trigger.
 - **playerId**: The player id (source) of the player to use for the callback.
 - **handler**: The handler function to execute after a callback with the following signature:
   ```lua
   function([...])
   ```
-  ### Parameter:
+  **Parameter:**
   - **...**: Any values returned by the client.
 - **...**: The values to be send to the client callback.
 
@@ -59,7 +59,7 @@ Triggers a callback on client side and executes a specified handler function ins
 TriggerWithTimeoutAsync(callbackName: string, playerId: string, timeout: integer, handler: function[, ...:any])
 ```
 
-### Parameter
+**Parameter:**
 - **callbackName**: The name of the callback to trigger.
 - **playerId**: The player id (source) of the player to use for the callback.
 - **timeout**: The timeout to use during the callback (in milliseconds).
@@ -67,6 +67,6 @@ TriggerWithTimeoutAsync(callbackName: string, playerId: string, timeout: integer
   ```lua
   function([...: any])
   ```
-  ### Parameter:
+  **Parameter:**
   - **...**: Any values returned by the client.
 - **...**: The values to be send to the client callback.
