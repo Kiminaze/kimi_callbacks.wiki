@@ -1,1 +1,18 @@
 Welcome to the kimi_callbacks wiki!
+
+# [Registering a callback](https://github.com/Kiminaze/kimi_callbacks/wiki/Registering-a-callback)
+  * [Server side](https://github.com/Kiminaze/kimi_callbacks/wiki/Registering-a-callback#server-side)
+  * [Client side](https://github.com/Kiminaze/kimi_callbacks/wiki/Registering-a-callback#client-side)
+# [Triggering callbacks from client side](https://github.com/Kiminaze/kimi_callbacks/wiki/Triggering-callbacks-from-client-side)
+  * [Trigger](https://github.com/Kiminaze/kimi_callbacks/wiki/Triggering-callbacks-from-client-side#trigger)
+  * [TriggerWithTimeout](https://github.com/Kiminaze/kimi_callbacks/wiki/Triggering-callbacks-from-client-side#triggerwithtimeout)
+  * [TriggerAsync](https://github.com/Kiminaze/kimi_callbacks/wiki/Triggering-callbacks-from-client-side#triggerasync)
+  * [TriggerWithTimeoutAsync](https://github.com/Kiminaze/kimi_callbacks/wiki/Triggering-callbacks-from-client-side#triggerwithtimeoutasync)
+# [Triggering callbacks from server side](https://github.com/Kiminaze/kimi_callbacks/wiki/Triggering-callbacks-from-server-side)
+  * [Trigger](https://github.com/Kiminaze/kimi_callbacks/wiki/Triggering-callbacks-from-server-side#trigger)
+  * [TriggerWithTimeout](https://github.com/Kiminaze/kimi_callbacks/wiki/Triggering-callbacks-from-server-side#triggerwithtimeout)
+  * [TriggerAsync](https://github.com/Kiminaze/kimi_callbacks/wiki/Triggering-callbacks-from-server-side#triggerasync)
+  * [TriggerWithTimeoutAsync](https://github.com/Kiminaze/kimi_callbacks/wiki/Triggering-callbacks-from-server-side#triggerwithtimeoutasync)
+# [Examples](https://github.com/Kiminaze/kimi_callbacks/wiki/Examples)
+  * [Client side](https://github.com/Kiminaze/kimi_callbacks/wiki/Examples#client-side-code)
+  * [Server side](https://github.com/Kiminaze/kimi_callbacks/wiki/Examples#server-side-code)
