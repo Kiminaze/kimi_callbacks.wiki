@@ -1,4 +1,4 @@
-# ServerCallback
+# Server side
 
 Registers a callback on server side. Thus the client can request data from the server.
 ```lua
@@ -15,7 +15,7 @@ function(playerId: string[, ...])
 - **...**: Any additional arguments given from client side that are necessary to the callback.
 
 
-# ClientCallback
+# Client side
 
 Similar to a ServerCallback but the other way around. The server can request data from a client.
 ```lua
