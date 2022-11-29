@@ -1,4 +1,4 @@
-There are a few different ways to request data from the server (or a client). All these functions are explained below.
+There are a few different ways to request data from the server. All these functions are explained below.
 
 # Trigger
 
